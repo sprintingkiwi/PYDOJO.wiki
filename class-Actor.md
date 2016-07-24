@@ -1,0 +1,1 @@
+The Actor class is kind of the main class of the pydojo library. It's based on loading an image and make it behave 
