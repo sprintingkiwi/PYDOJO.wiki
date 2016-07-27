@@ -2,4 +2,4 @@ The **Actor** class is kind of the main class of the pydojo library. It's based 
 
 #Methods:#
 `forward(steps)`
-Muove l'attore 
+Moves the Actor forward by steps pixels, following its direction.
