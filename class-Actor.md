@@ -34,3 +34,6 @@ Set the Actor's x coordinate.
 
 `sety`
 Set the Actor's y coordinate.
+
+`getposition`
+Returns a list with the Actor's coordinates: [x, y]
