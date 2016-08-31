@@ -19,3 +19,12 @@ The same as _load(path, cosname=None)_
 
 `setcostume(newcostume)`
 Changes the actual costume of the Actor to the argument _newcostume_. The _newcostume_ argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
+
+`getcostume()`
+Returns the Actor's actual costume.
+
+`nextcostume()`
+Changes the Actor's costume with the next one in the Actor's costumes list.
+
+`setposition(x, y)`
+Set the Actor's position to the coordinates (x, y). It still works if you pass two 
