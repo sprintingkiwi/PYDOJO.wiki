@@ -3,4 +3,19 @@ An Actor has a direction in which it will move when issued the **forward(steps)*
 
 #Methods:#
 `forward(steps)`
-Moves the Actor forward by steps pixels, following its direction.
+Moves the Actor forward by _steps_ pixels, following its direction.
+
+`right(angle)`
+Makes the Actor turn clockwise of a certain angle argument.
+
+`left(angle)`
+Makes the Actor turn clockwise of a certain angle argument.
+
+`load(path, cosname=None)`
+Adds a costume to the Actor's costume list. The _path_ argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume's name can be passed as argument to the _setcostume_ method to switch to it.
+
+'loadcostume(path, cosname=None)'
+The same as _load(path, cosname=None)_
+
+'setcostume(newcostume)'
+Change the actual costume of the Actor to the argument _newcostume_. The _newcostume_ argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
