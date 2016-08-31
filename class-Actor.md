@@ -18,4 +18,4 @@ Adds a costume to the Actor's costume list. The _path_ argument must be a string
 The same as _load(path, cosname=None)_
 
 `setcostume(newcostume)`
-Change the actual costume of the Actor to the argument _newcostume_. The _newcostume_ argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
+Changes the actual costume of the Actor to the argument _newcostume_. The _newcostume_ argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
