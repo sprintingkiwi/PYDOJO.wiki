@@ -27,4 +27,7 @@ Returns the Actor's actual costume.
 Changes the Actor's costume with the next one in the Actor's costumes list.
 
 `setposition(x, y)`
-Set the Actor's position to the coordinates (x, y). It still works if you pass two 
+Set the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate arguments.
+
+`setx`
+Set the Actor's x coordinate.
