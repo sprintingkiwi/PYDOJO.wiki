@@ -31,3 +31,6 @@ Set the Actor's position to the coordinates (x, y). It still works if you pass x
 
 `setx`
 Set the Actor's x coordinate.
+
+`sety`
+Set the Actor's y coordinate.
