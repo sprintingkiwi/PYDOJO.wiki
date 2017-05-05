@@ -2,7 +2,7 @@
 
 `Actor(path, cosname=None)` -> Actor
 
-The **Actor** class is the main class of PYDOJO. It works loading an image and controlling it's behaviour in a way similar to the Turtle() object, or the Scratch Sprites.
+The **Actor** class is the main class of PYDOJO. It works loading an image and controlling it's behaviour in a way similar to the Papert's [Turtle](https://docs.python.org/2/library/turtle.html#module-turtle), or the MIT [Scratch](scratch.mit.edu) Sprites.
 An Actor has a direction in which it will move when issued the **forward(steps)** method. It has **right(angle)** and **left(angle)** methods that make it turn around, and many other methods designed to easily obtain cool results and rapid feedback with few lines of code.
 
 # Methods
