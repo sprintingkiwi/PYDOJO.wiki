@@ -1,15 +1,14 @@
 The **Actor** class is the main class of PYDOJO. It works loading an image and controlling it's behaviour in a way similar to the Turtle() object, or the Scratch Sprites.
 An Actor has a direction in which it will move when issued the **forward(steps)** method. It has **right(angle)** and **left(angle)** methods that make it turn around, and many other methods designed to easily obtain cool results and rapid feedback with few lines of code.
 
-#Methods:#
 `forward(steps)`
-Moves the Actor forward by _steps_ pixels, following its direction.
+Moves the Actor forward by `steps` pixels, following its direction.
 
 `right(angle)`
-Makes the Actor turn clockwise of a certain angle argument.
+Makes the Actor turn clockwise of `angle` degrees.
 
 `left(angle)`
-Makes the Actor turn clockwise of a certain angle argument.
+Makes the Actor turn clockwise of `angle` degrees.
 
 `load(path, cosname=None)`
 Adds a costume to the Actor's costume list. The _path_ argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume's name can be passed as argument to the _setcostume_ method to set it as the actual (visible) costume.
