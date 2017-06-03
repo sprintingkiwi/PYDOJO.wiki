@@ -1,4 +1,5 @@
-# screen(width, height, fullscreen=False)
+`screen(width, height, fullscreen=False)`
+
 The screen function will probably be the first function you want to run in ordert to start your game.
 
 It takes three arguments:
