@@ -3,8 +3,7 @@ from pydojo import *
 # CREATE GAME DISPLAY
 screen(800, 600)
 
-# Write here your setup instructions.
-# Will be executed only once when the game starts.
+# Write here the setup instructions to be executed only once when the game starts.
 
 # MAIN LOOP
 while True:
