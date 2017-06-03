@@ -1,5 +1,6 @@
 ```
 from pydojo import *
+
 # CREATE GAME DISPLAY
 screen(800, 600)
 
