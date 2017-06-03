@@ -18,7 +18,12 @@ Usually it will be run at the end of the MAIN LOOP.
 `fill(color)`
 
 Fill the screen with a color.
-The color argument must be a list (or a tuple) defining the three RGB values. There are many CONSTANTS colors you can use: let's give a look at the [Pydojo CONSTANTS page](https://github.com/sprintingkiwi/PYDOJO/wiki/CONSTANTS).
+- **color** argument must be a list (or a tuple) defining the three RGB values. There are many ready-made colors you can use: give a look at the [CONSTANTS page](https://github.com/sprintingkiwi/PYDOJO/wiki/CONSTANTS).
+
+## background
+`background(path)`
+
+Fill the screen with a background image that will always stay behind the Actors.
 
 ## clear
 `clear()`
