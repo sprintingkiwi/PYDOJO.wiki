@@ -1,4 +1,5 @@
 # Colors
+```
 BLACK = [0, 0, 0]
 
 WHITE = [255, 255, 255]
@@ -34,8 +35,10 @@ TOMATO = [255, 99, 71]
 BEIGE = [245, 245, 220]
 
 LAVENDER = [230, 230, 250]
+```
 
 # Colors list
+```
 COLORS = [RED,
           GREEN,
           BLUE,
@@ -55,8 +58,11 @@ COLORS = [RED,
           TOMATO,
           BEIGE,
           LAVENDER]
+```
 
 # CENTER
+```
 CENTER.x = screen width / 2
 
 CENTER.y = screen height / 2
+```
