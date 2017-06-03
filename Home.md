@@ -8,4 +8,4 @@ The target is to let the user learn the basic concepts of coding.
 
 # CLASSES
 - [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
-- [Text]()
+- [Text](https://github.com/sprintingkiwi/PYDOJO/wiki/Text)
