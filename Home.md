@@ -3,7 +3,7 @@ The underlying logic is similar to Pygame and inspired by LOGO and Scratch (http
 The target is to let the user learn the basic concepts of coding.
 
 # FUNCTIONS
-- [Basics]()
+- [Basics](https://github.com/sprintingkiwi/PYDOJO/wiki/Basic-functions)
 - [Advanced](https://github.com/sprintingkiwi/PYDOJO/wiki/Advanced-functions)
 
 # CLASSES
