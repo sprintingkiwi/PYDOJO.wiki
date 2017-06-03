@@ -5,5 +5,5 @@ PYDOJO aims to be a simple and intuitive python library, built upon Pygame, that
 The target is to let the user learn the basic concepts of coding.
 
 CLASSES:
-* [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/class-Actor)
+* [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
 * 
