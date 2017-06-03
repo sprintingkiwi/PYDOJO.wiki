@@ -23,7 +23,7 @@ Fill the screen with a color.
 ## background
 `background(path)`
 
-Fill the screen with a background image that will be always drawn behind the Actors.
+Fill the screen with a background image that will be always drawn behind the Actors. The backgroung image will be stretched to match the screen resolution.
 
 ## clear
 `clear()`
