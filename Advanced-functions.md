@@ -1,1 +1,2 @@
-# clone(actor)
+# Generate clones of Actors
+`clone(actor)`
