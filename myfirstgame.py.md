@@ -1,4 +1,4 @@
-```
+```py
 from pydojo import *
 
 # CREATE GAME DISPLAY
