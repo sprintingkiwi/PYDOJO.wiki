@@ -7,6 +7,8 @@ An Actor has a direction in which it will move when issued the `forward(steps)` 
 
 # Methods
 
+## Movement
+
 `forward(steps)`
 Moves the Actor forward by `steps` pixels, following its direction.
 
@@ -16,8 +18,21 @@ Makes the Actor turn clockwise of `angle` degrees.
 `left(angle)`
 Makes the Actor turn clockwise of `angle` degrees.
 
+`goto(x, y)`
+Set the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate arguments. You can also pass an Actor argument, or the MOUSE object, to reach it's position.
+
+`setx`
+Set the Actor's x coordinate.
+
+`sety`
+Set the Actor's y coordinate.
+
+`getposition`
+Returns a list with the Actor's coordinates: [x, y]
+
 `load(path, cosname=None)`
-Adds a costume to the Actor's costume list. The _path_ argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume's name can be passed as argument to the _setcostume_ method to set it as the actual (visible) costume.
+Adds a costume to the Actor's costume list. The _path_ argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume name can later be passed as argument to the Actor.setcostume method to set it as the actual (visible) costume.
+You can also pass a directory (without ending "/") as the path argument. In that case all the images in that directory will be loaded and archived in the Actor's animations dictionary. The animation name is the directory name and can later  be passed as a string argument to the Actor.play method.
 
 `loadcostume(path, cosname=None)`
 The same as _load(path, cosname=None)_
@@ -30,15 +45,3 @@ Returns the Actor's actual costume.
 
 `nextcostume()`
 Changes the Actor's costume with the next one in the Actor's costumes list.
-
-`setposition(x, y)`
-Set the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate arguments.
-
-`setx`
-Set the Actor's x coordinate.
-
-`sety`
-Set the Actor's y coordinate.
-
-`getposition`
-Returns a list with the Actor's coordinates: [x, y]
