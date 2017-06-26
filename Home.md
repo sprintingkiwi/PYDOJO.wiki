@@ -9,3 +9,4 @@ The target is to let the user learn the basic concepts of coding, while having f
 # CLASSES
 - [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
 - [Text](https://github.com/sprintingkiwi/PYDOJO/wiki/Text)
+- [Sound](https://github.com/sprintingkiwi/PYDOJO/wiki/Sound)
