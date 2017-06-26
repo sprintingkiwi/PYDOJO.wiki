@@ -13,4 +13,5 @@ The target is to let the user learn the basic concepts of coding, while having f
 
 # OTHER
 - [Colors](https://github.com/sprintingkiwi/PYDOJO/wiki/Colors)
+- [Keyboard Events](https://github.com/sprintingkiwi/PYDOJO/wiki/Keyboard-Events)
 - [Other Useful Globals](https://github.com/sprintingkiwi/PYDOJO/wiki/Other-Useful-Globals)
