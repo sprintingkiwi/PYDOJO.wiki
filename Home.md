@@ -10,3 +10,7 @@ The target is to let the user learn the basic concepts of coding, while having f
 - [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
 - [Text](https://github.com/sprintingkiwi/PYDOJO/wiki/Text)
 - [Sound](https://github.com/sprintingkiwi/PYDOJO/wiki/Sound)
+
+#Other
+- [Colors](https://github.com/sprintingkiwi/PYDOJO/wiki/Colors)
+- [Other Useful Globals](https://github.com/sprintingkiwi/PYDOJO/wiki/Other-Useful-Globals)
