@@ -4,7 +4,7 @@ The target is to let the user learn the basic concepts of coding, while having f
 
 # FUNCTIONS
 - [Game Display](https://github.com/sprintingkiwi/PYDOJO/wiki/Game-Display)
-- [Utils](https://github.com/sprintingkiwi/PYDOJO/wiki/Advanced-functions)
+- [Clones](https://github.com/sprintingkiwi/PYDOJO/wiki/Clone)
 
 # CLASSES
 - [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
