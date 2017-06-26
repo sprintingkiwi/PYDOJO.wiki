@@ -68,11 +68,11 @@ Set the Actor's y coordinate.
 ## Costumes
 
 `load(path, cosname=None)`
-Add a costume to the Actor's costume list. The _path_ argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume name can later be passed as argument to the Actor.setcostume method to set it as the actual (visible) costume.
-You can also pass a directory (without ending "/") as the path argument. In that case all the images in that directory will be loaded and archived in the Actor's animations dictionary. The animation name is the directory name and can later  be passed as a string argument to the Actor.play method.
+Add a costume to the Actor's costume list. The *path* argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume name can later be passed as argument to the Actor.setcostume method to set it as the actual (visible) costume.
+You can also pass a directory (without ending "/") as the *path* argument. In that case all the images in that directory will be loaded and archived in the Actor's animations dictionary. The animation name is the directory name and can later  be passed as string argument to the Actor.play method.
 
 `setcostume(newcostume)`
-Change the actual costume of the Actor to the argument _newcostume_. The _newcostume_ argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
+Change the actual costume of the Actor to the argument *newcostume*. The *newcostume* argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
 
 `slidecostumes(first=None, last=None, pause=10, interval=1)`
-Slide the Actor's costume between the costumes numbers passed as arguments, first and last, in the Actor's costumes list. If you pass no arguments, it will just slide all the costumes. An optional pause argument can be passed to determine the frames between a costume and the next one. An optional interval argument can be passed to determine how many costumes will go from one to the other.
+Slide the Actor's costume between the costumes numbers passed as arguments, *first* and *last*, in the Actor's costumes list. If you pass no arguments, it will just slide all the costumes. An optional *pause* argument can be passed to determine the frames between a costume and the next one. An optional *interval* argument can be passed to determine how many costumes will go from one to the other.
