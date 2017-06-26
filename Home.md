@@ -3,7 +3,7 @@ The underlying logic is inspired by LOGO and Scratch (http://scratch.mit.edu).
 The target is to let the user learn the basic concepts of coding, while having fun creating simple games, animations, Turtle art, and much more!
 
 # FUNCTIONS
-- [Game Display](https://github.com/sprintingkiwi/PYDOJO/wiki/Basic-functions)
+- [Game Display](https://github.com/sprintingkiwi/PYDOJO/wiki/Game-Display)
 - [Utils](https://github.com/sprintingkiwi/PYDOJO/wiki/Advanced-functions)
 
 # CLASSES
