@@ -1,3 +1,4 @@
+```
 UP = pygame.K_UP
 DOWN = pygame.K_DOWN
 LEFT = pygame.K_LEFT
@@ -108,3 +109,4 @@ LSUPER = pygame.K_LSUPER
 RSUPER = pygame.K_RSUPER
 PRINT = pygame.K_PRINT
 EURO = pygame.K_EURO
+```
