@@ -81,10 +81,6 @@ Move the Actor to a random position.
 
 `bounce()`
 
-`pendown()`
-
-`penup()`
-
 ## Costumes
 
 `load(path, cosname=None)`
@@ -101,6 +97,10 @@ Slide the Actor's costume between the costumes numbers passed as int arguments, 
 Slide the Actor's costume between the costumes archived in its animations dictionary under the *animation* argument key. An optional *fps* int argument can be passed to determine the animation (frames per second) speed. An optional *loop* boolean argument can be passed to determine if the animation will loop forever (default) or end when the last costume is set.
 
 ## Turtle
+
+`pendown()`
+
+`penup()`
 
 `setpencolor(color)`
 
