@@ -3,98 +3,118 @@
 `Actor(path, cosname=None)` -> Actor
 
 The **Actor** class is the main class of Pydojo and inherits from **pygame.sprite.Sprite**. It works loading an image and controlling it's behaviour in a way similar to the Papert's [Turtle](https://docs.python.org/2/library/turtle.html#module-turtle), or the MIT [Scratch](scratch.mit.edu) Sprites.
-An Actor has a direction in which it will move when issued the `forward(steps)` method. It has `right(angle)` and `left(angle)` methods that make it turn around, and many other methods designed to easily obtain cool results and rapid feedback with few lines of code.
+An Actor has a direction in which it will move when you call the `forward(steps)` method. It has `right(angle)` and `left(angle)` methods that make it turn around, and many other behaviors designed to easily obtain cool results and rapid feedback with few lines of code.
 
 # Attributes
 
 `x`
+Horizontal position of the Actor (increases from left to right).
 
 `y`
+Vertical position of the Actor (increases from up to down).
 
 `direction`
+The angle in which the Actor points (90=right, -90=left, 0=up, 180=down).
 
 `rotation`
+The rotation style.
 
 `width`
+Actual costume's image width.
 
 `height`
+Actual costume's image heigth.
 
 `size`
+Actual costume's image size.
 
 `rect`
+Actual costume's image rect (x, y, width, height).
 
 `layer`
+Z level layer order: Actors with higher layer will be drawn over Actors with lower layers.
 
 `hidden`
+Boolean representing the visibility state of the Actor.
 
 `costume`
+Actual Actor's image.
 
 `costumes`
+String name of the actual Actor's costume
 
 `animation`
+Dictionary containing the "name" of the current animation and its "state": playing or ended.
 
 `animations`
+Dictionary in which the information about all the Actor's animations are organized and archived. Each animation is a key "name" with a dictionary as value, containing its "begin" and "end" costume numbers.
 
 `pencolor`
+Actual turtle pen color [r, g, b].
 
 `pensize`
+Actual turtle pen size (int).
 
 `penstate`
+Actual turtle pen state ("up" or "down").
 
 `tags`
+List of the tags attached to the Actor.
 
 # Methods
 
 ## Movement
 
 `forward(steps)`
-Move the Actor forward by *steps* (int argument) pixels, following its direction.
+Moves the Actor forward by *steps* (int argument) pixels, following its direction.
 
 `right(angle)`
-Make the Actor turn clockwise of *angle* (int argument) degrees. It changes both the image rotation and the movement direction.
+Makes the Actor turn clockwise of *angle* (int argument) degrees. It changes both the image rotation and the movement direction.
 
 `left(angle)`
-Make the Actor turn counterclockwise of *angle* (int argument) degrees. It changes both the image rotation and the movement direction.
+Makes the Actor turn counterclockwise of *angle* (int argument) degrees. It changes both the image rotation and the movement direction.
 
 `rotate(style)`
-Set the Actor's rotation style. The *style* argument can be 360 (int; default) to make the Actor's image turn around while moving, "flip" (string) to make the Actor's image just mirror horizontally or False (bool) not to modify the image.
+Sets the Actor's rotation style. The *style* argument can be 360 (int; default) to make the Actor's image turn around while moving, "flip" (string) to make the Actor's image just mirror horizontally or False (bool) not to modify the image.
 
 `roll(angle)`
 The Actor's image rotate clockwise of *angle* (int argument) degrees without changing the Actor's movement direction.
 
 `setdirection(self, angle)`
-Change the Actor's movement direction without rotating it's image.
+Changes the Actor's movement direction without rotating it's image.
 
 `goto(x, y)`
-Set the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate int arguments. You can also pass an Actor argument, or the MOUSE object, to reach it's position.
+Sets the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate int arguments. You can also pass an Actor argument, or the MOUSE object, to reach it's position.
 
 `setx(x)`
-Set the Actor's x coordinate.
+Sets the Actor's x coordinate.
 
 `sety(y)`
-Set the Actor's y coordinate.
+Sets the Actor's y coordinate.
 
 `gorand(self, rangex=None, rangey=None)`
-Move the Actor to a random position.
+Moves the Actor to a random position.
 
-`glide(x, y)`
+`glide(x, y, speed=10)`
+The Actor glides towards the specified coordinates (int) moving forward *speed* steps at every frame.
 
 `bounce()`
+Tells the Actor to bounce when touching the edge of the screen (needs to be called every frame).
 
 ## Costumes
 
 `load(path, cosname=None)`
-Add a costume to the Actor's costume list. The *path* argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume name can later be passed as argument to the Actor.setcostume method to set it as the actual (visible) costume.
+Adds a costume to the Actor's costume list. The *path* argument must be a string: "path/to_the/image.png". If the cosname argument is passed, the costume will be saved with that name. The costume name can later be passed as argument to the Actor.setcostume method to set it as the actual (visible) costume.
 You can also pass a directory (without ending "/") as the *path* argument. In that case all the images in that directory will be loaded and archived in the Actor's animations dictionary. The animation name is the directory name and can later  be passed as string argument to the Actor.play method.
 
 `setcostume(newcostume)`
-Change the actual costume of the Actor to the string argument *newcostume*. The *newcostume* argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
+Changes the actual costume of the Actor to the string argument *newcostume*. The *newcostume* argument can be integer or string. If int, the method search for the respective costume's ID. If string, the method search for a costume with that name.
 
 `slidecostumes(first=None, last=None, pause=10, interval=1)`
-Slide the Actor's costume between the costumes numbers passed as int arguments, *first* and *last*, in the Actor's costumes list. If you pass no arguments, it will just slide all the costumes. An optional *pause* int argument can be passed to determine the frames between a costume and the next one. An optional *interval* int argument can be passed to determine how many costumes will go from one to the other.
+Slides the Actor's costume between the costumes numbers passed as int arguments, *first* and *last*, in the Actor's costumes list. If you pass no arguments, it will just slide all the costumes. An optional *pause* int argument can be passed to determine the frames between a costume and the next one. An optional *interval* int argument can be passed to determine how many costumes will go from one to the other.
 
 `play(self, animation, fps=15, loop=True, interval=1)`
-Slide the Actor's costume between the costumes archived in its animations dictionary under the *animation* argument key. An optional *fps* int argument can be passed to determine the animation (frames per second) speed. An optional *loop* boolean argument can be passed to determine if the animation will loop forever (default) or end when the last costume is set.
+Slides the Actor's costume between the costumes archived in its animations dictionary under the *animation* argument key. An optional *fps* int argument can be passed to determine the animation (frames per second) speed. An optional *loop* boolean argument can be passed to determine if the animation will loop forever (default) or end when the last costume is set.
 
 ## Turtle
 
