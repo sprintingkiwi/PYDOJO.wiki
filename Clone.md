@@ -6,18 +6,22 @@ This function returns a clone of an Actor instance.
 ## Example
 
 ```
+from pydojo import *
+screen(1280, 720)
+
 apple = Actor('example_asset/characters/apple.png')
 apple.layer = 10
 apple.scale(0.5)
+apple.point(180)
 apple.hide()
 
 food = []
 
 for i in range(10):
-    m = clone(apple)
-    m.gorand()
-    m.show()
-    food.append(m)
+    a = clone(apple)
+    a.gorand()
+    a.show()
+    food.append(a)
 
 print food
 
