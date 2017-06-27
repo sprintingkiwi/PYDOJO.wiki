@@ -4,7 +4,6 @@
 This function returns a clone of an Actor instance.
 
 ## Example
-
 ```py
 from pydojo import *
 screen(1280, 720)
