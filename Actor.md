@@ -74,6 +74,9 @@ Makes the Actor turn clockwise of *angle* (int argument) degrees. It changes bot
 `left(angle)`
 Makes the Actor turn counterclockwise of *angle* (int argument) degrees. It changes both the image rotation and the movement direction.
 
+`point(target, y=None)`
+Changes the Actor's movement direction and image heading to point at the target argument position. You can also pass an int angle or two coordinates.
+
 `rotate(style)`
 Sets the Actor's rotation style. The *style* argument can be 360 (int; default) to make the Actor's image turn around while moving, "flip" (string) to make the Actor's image just mirror horizontally or False (bool) not to modify the image.
 
@@ -132,5 +135,8 @@ Set the size of the pen (int; radius of the circle point).
 
 `changepencolor(interval=1)`
 Scale the pen color this way:
-![alt text](https://i.stack.imgur.com/E1dEh.jpg = 250x100)
+![](https://i.stack.imgur.com/E1dEh.jpg)
 An optional int *interval* argument can be passed to determine how many colors wll be ignored between one and another, and so the speed of the scale.
+
+`stamp()`
+Stamps the Actor's image to the pen drawing surface.
