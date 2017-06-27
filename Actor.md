@@ -160,14 +160,6 @@ Mirrors all Actor's costumes following the string *direction* argument ("horizon
 `scale(w, h=None)`
 Scales all Actor's costumes. A float ratio value can be passed as *w* argument (leaving *h* empty).
 
-## Other
-
-`tag(tag)`
-Adds the string *tag* argument to the Actor's tags list and to the system tags dictionary.
-
-`Untag(tag)`
-Removes the string *tag* argument to the Actor's tags list and to the system tags dictionary.
-
 ## Mouse
 
 `click()`
@@ -178,3 +170,20 @@ Returns True if the Actor is clicked with the central mouse button.
 
 `rightclick()`
 Returns True if the Actor is clicked with the right mouse button.
+
+## Collisions
+
+`collide(target)`
+Returns True if the Actor is touching the *target* Actor. You can pass a list of Actors and the method will return True if the Actor is touching any of ther Actors in the list. You can also pass a string tag argument and it will return True if the Actor is touching any of the Actors with tag that way.
+Note that only with a list argument you can have control over the specific (other) Actor whom triggered the collision. You cannot do that using the tags system.
+
+`collidepoint(x=0, y=0)`
+Returns True if the Actor is touching the specified point. Coordinates can be passed as separate arguments or as a single list/tuple.
+
+## Other
+
+`tag(tag)`
+Adds the string *tag* argument to the Actor's tags list and to the system tags dictionary.
+
+`Untag(tag)`
+Removes the string *tag* argument to the Actor's tags list and to the system tags dictionary.
