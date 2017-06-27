@@ -38,10 +38,10 @@ Z level layer order: Actors with higher layer will be drawn over Actors with low
 Boolean representing the visibility state of the Actor.
 
 `costume`
-Actual Actor's image.
+String name of the actual Actor's costume.
 
 `costumes`
-String name of the actual Actor's costume
+List containing all Actor's costumes.
 
 `animation`
 Dictionary containing the "name" of the current animation and its "state": playing or ended.
@@ -50,7 +50,7 @@ Dictionary containing the "name" of the current animation and its "state": playi
 Dictionary in which the information about all the Actor's animations are organized and archived. Each animation is a key "name" with a dictionary as value, containing its "begin" and "end" costume numbers.
 
 `pencolor`
-Actual turtle pen color [r, g, b].
+Actual turtle pen color [r, g, b]. Each value must be integer and inside range(0, 255).
 
 `pensize`
 Actual turtle pen size (int).
@@ -119,11 +119,17 @@ Slides the Actor's costume between the costumes archived in its animations dicti
 ## Turtle
 
 `pendown()`
+Puts down the pen, so that it can draw.
 
 `penup()`
+Pulls up the pen, not to draw anymore.
 
 `setpencolor(color)`
+Set the color of the pen (int). Could be a [r, g, b] list or a global prefab color (example: RED, YELLOW, CYAN, ...)
 
 `setpensize(size)`
+Set the size of the pen (int; radius of the circle point).
 
 `changepencolor(interval=1)`
+Scale the pen color 
+![alt text](https://i.stack.imgur.com/E1dEh.jpg)
