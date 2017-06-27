@@ -131,5 +131,6 @@ Set the color of the pen (int). Could be a [r, g, b] list or a global prefab col
 Set the size of the pen (int; radius of the circle point).
 
 `changepencolor(interval=1)`
-Scale the pen color 
+Scale the pen color this way:
 ![alt text](https://i.stack.imgur.com/E1dEh.jpg)
+An optional int *interval* argument can be passed to determine how many colors wll be ignored between one and another, and so the speed of the scale.
