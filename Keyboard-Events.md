@@ -1,4 +1,23 @@
-```
+# Functions
+
+To check inputs from the keyboard you can use the following functions:
+
+`key(keycode)`
+Returns True while the *keycode* argument key is being pressed.
+
+`keydown(keycode)`
+Returns True when the *keycode* argument key is pressed (only one frame).
+
+`keyup(keycode)`
+Returns True when the *keycode* argument key is released.
+
+# Examples
+
+
+
+# Global Keycodes
+
+```py
 UP = pygame.K_UP
 DOWN = pygame.K_DOWN
 LEFT = pygame.K_LEFT
