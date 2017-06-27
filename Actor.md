@@ -140,3 +140,41 @@ An optional int *interval* argument can be passed to determine how many colors w
 
 `stamp()`
 Stamps the Actor's image to the pen drawing surface.
+
+## Visibility
+
+`hide(t=-1)`
+Hides the Actor for on optional time t. If t == -1 then it will remain hidden until the Actor.show method is called.
+
+`show()`
+Shows a hidden Actor.
+
+`setlayer()`
+Sets the Z level layer of the Actor.
+
+## Transform
+
+`flip(direction)`
+Mirrors all Actor's costumes following the string *direction* argument ("horizontal" or "vertical").
+
+`scale(w, h=None)`
+Scales all Actor's costumes. A float ratio value can be passed as *w* argument (leaving *h* empty).
+
+## Other
+
+`tag(tag)`
+Adds the string *tag* argument to the Actor's tags list and to the system tags dictionary.
+
+`Untag(tag)`
+Removes the string *tag* argument to the Actor's tags list and to the system tags dictionary.
+
+## Mouse
+
+`click()`
+Returns True if the Actor is clicked with the left mouse button.
+
+`centralclick()`
+Returns True if the Actor is clicked with the central mouse button.
+
+`rightclick()`
+Returns True if the Actor is clicked with the right mouse button.
