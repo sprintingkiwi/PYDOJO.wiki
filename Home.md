@@ -4,6 +4,8 @@ The target is to let the user learn the basic concepts of coding, while having f
 
 # FUNCTIONS
 - [Game Display](https://github.com/sprintingkiwi/PYDOJO/wiki/Game-Display)
+- [Keyboard Events](https://github.com/sprintingkiwi/PYDOJO/wiki/Keyboard-Events)
+- [Mouse](https://github.com/sprintingkiwi/PYDOJO/wiki/Mouse)
 - [Clones](https://github.com/sprintingkiwi/PYDOJO/wiki/Clone)
 
 # CLASSES
@@ -13,5 +15,4 @@ The target is to let the user learn the basic concepts of coding, while having f
 
 # OTHER
 - [Colors](https://github.com/sprintingkiwi/PYDOJO/wiki/Colors)
-- [Keyboard Events](https://github.com/sprintingkiwi/PYDOJO/wiki/Keyboard-Events)
 - [Other Useful Globals](https://github.com/sprintingkiwi/PYDOJO/wiki/Other-Useful-Globals)
