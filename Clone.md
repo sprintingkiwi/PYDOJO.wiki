@@ -40,9 +40,9 @@ while True:
 spawn(actor, speed=None, direction=None, position=None, target=None, setup_behavior=None, update_behavior=None, autoshow=True)
 ```
 
-Originate *actor* Actor in *position* list argument coordinates. The Actor will point to the optional *direction* argument in the first frame and to the optional *target* argument in every other frame after that.
+Originate *actor* Actor in *position* list argument coordinates. The Actor will point to the optional *direction* argument in the first frame and to the optional *target* argument at every **update()** function call.
 The *autoshow* argument tells the spawned Actor to show itself even if the original Actor is hidden.
-Optional *setup_behavior* and *update_behavior* function arguments can be passed. The *setup_behavior* will be called once when the Actor spawns, while the *update_behavior* will be called every frame after.
+Optional *setup_behavior* and *update_behavior* function arguments can be passed. The *setup_behavior* will be called once when the Actor spawns, while the *update_behavior* will be called at every **update()** function call.
 
 ## Example
 
