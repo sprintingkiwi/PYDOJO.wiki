@@ -34,7 +34,7 @@ while True:
     update()
 ```
 
-# Spawn
+# spawn
 
 ```py
 spawn(actor, speed=None, direction=None, position=None, target=None, setup_behavior=None, update_behavior=None, autoshow=True)
