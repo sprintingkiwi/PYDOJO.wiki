@@ -92,10 +92,16 @@ Changes the Actor's movement direction without rotating it's image.
 Sets the Actor's position to the coordinates (x, y). It still works if you pass x and y as two separate int arguments. You can also pass an Actor argument, or the MOUSE object, to reach it's position.
 
 `setx(x)`
-Sets the Actor's x coordinate.
+Sets the Actor x coordinate to *x*.
 
 `sety(y)`
-Sets the Actor's y coordinate.
+Sets the Actor y coordinate to *y*.
+
+`changex(x)`
+Change the Actor x coordinate by *x*.
+
+`changey(y)`
+Change the Actor y coordinate by *y*.
 
 `gorand(self, rangex=None, rangey=None)`
 Moves the Actor to a random position.
@@ -105,6 +111,10 @@ The Actor glides towards the specified coordinates (int) moving forward *speed* 
 
 `bounce()`
 Tells the Actor to bounce when touching the edge of the screen (needs to be called every frame).
+
+`jump(height=100, step=10, jumps=1)`
+Moves the Actor up and down of *height* pixels, *steps* pixel each frame. The jump can be repeated *jumps* - 1 times while still jumping.
+
 
 ## Costumes
 
