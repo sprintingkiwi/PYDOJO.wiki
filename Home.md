@@ -7,7 +7,7 @@ The target is to let the user learn the basic concepts of coding, while having f
 - [Keyboard Events](https://github.com/sprintingkiwi/PYDOJO/wiki/Keyboard-Events)
 - [Mouse](https://github.com/sprintingkiwi/PYDOJO/wiki/Mouse)
 - [Clones](https://github.com/sprintingkiwi/PYDOJO/wiki/Clone)
-- [Scene Management] (https://github.com/sprintingkiwi/PYDOJO/wiki/Scene-Management)
+- [Scene Management](https://github.com/sprintingkiwi/PYDOJO/wiki/Scene-Management)
 
 # CLASSES
 - [Actor](https://github.com/sprintingkiwi/PYDOJO/wiki/Actor)
