@@ -4,7 +4,7 @@
 execute(path)
 ```
 
-Executes another file at *path* string argument.
+Executes another file located at *path* string argument.
 
 # Save & Load Data
 
